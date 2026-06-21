@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashutosh Pradhan | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+body{
+    background:#0f172a;
+    color:white;
+}
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#111827;
+    padding:15px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero h1 span{
+    color:#38bdf8;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+    max-width:700px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:black;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.title{
+    font-size:2rem;
+    color:#38bdf8;
+    margin-bottom:30px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.card h3{
+    color:#38bdf8;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+
+.socials a{
+    color:white;
+    font-size:25px;
+    margin:10px;
+}
+.socials a:hover{
+    color:#38bdf8;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Ashutosh</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Hi, I'm <span>Ashutosh Pradhan</span></h1>
+
+<h2>MCA Student | Machine Learning Enthusiast</h2>
+
+<p>
+Passionate about Machine Learning and Software Development,
+with hands-on experience in developing intelligent solutions
+and user-focused applications.
+</p>
+
+<a href="resume.pdf" class="btn">Download Resume</a>
+
+<div class="socials">
+<a href="https://github.com/Ashuexe"><i class="fab fa-github"></i></a>
+<a href="https://linkedin.com/in/ashutosh-pradhan-1544772b3"><i class="fab fa-linkedin"></i></a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+
+<div class="card">
+<p>
+I am currently pursuing a Master of Computer Applications
+(MCA) with a specialization in Machine Learning at Centurion University of Technology and Management.
+
+I have strong knowledge of Java, Python, SQL, Machine Learning,
+and Data Analysis. I enjoy building intelligent systems and
+solving real-world problems through technology.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+<div class="skill">Java</div>
+<div class="skill">Python</div>
+<div class="skill">SQL</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">Scikit-Learn</div>
+<div class="skill">Pandas</div>
+<div class="skill">NumPy</div>
+<div class="skill">MySQL</div>
+<div class="skill">GitHub</div>
+<div class="skill">VS Code</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Projects</h2>
+
+<div class="card">
+<h3>Breast Cancer Detection System</h3>
+<p>
+Implemented Machine Learning algorithms such as
+SVM, Random Forest, and Logistic Regression
+to predict breast cancer from diagnostic data.
+</p>
+
+<p><b>Tech:</b> Python, Pandas, Scikit-Learn, Matplotlib</p>
+</div>
+
+<div class="card">
+<h3>Smart Library Management System</h3>
+<p>
+Desktop-based library management application with
+book issue/return management, login system,
+search functionality, and CRUD operations.
+</p>
+
+<p><b>Tech:</b> Java Swing, JDBC, MySQL</p>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="title">Experience</h2>
+
+<div class="card">
+<h3>AI Virtual Intern</h3>
+<p>Acmegrade Pvt. Ltd. | Jun 2025 - Jul 2025</p>
+
+<ul>
+<li>Worked on AI and ML workflows.</li>
+<li>Performed data preprocessing and model evaluation.</li>
+<li>Built classification and regression models.</li>
+<li>Used Pandas and Scikit-Learn extensively.</li>
+</ul>
+</div>
+</section>
+
+<section id="education">
+<h2 class="title">Education</h2>
+
+<div class="card">
+<h3>Master of Computer Applications</h3>
+<p>Centurion University of Technology and Management</p>
+<p>2024 - 2026 | CGPA: 8.7</p>
+</div>
+
+<div class="card">
+<h3>Bachelor of Information Technology and Management</h3>
+<p>Ravenshaw University</p>
+<p>2021 - 2024 | CGPA: 7.67</p>
+</div>
+</section>
+
+<section id="certifications">
+<h2 class="title">Certifications</h2>
+
+<div class="card">
+<ul>
+<li>Data Analytics Job Simulation – Deloitte</li>
+<li>Python with AI – Great Learning Academy</li>
+<li>SQL Basics Certification</li>
+<li>Java SQL Basics Programming</li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+
+<div class="card contact">
+<p><i class="fas fa-envelope"></i> ashutoshpradhan382@gmail.com</p>
+<p><i class="fas fa-phone"></i> +91 6370180690</p>
+<p><i class="fas fa-map-marker-alt"></i> Bhubaneswar, Odisha</p>
+<br>
+<a href="https://github.com/Ashuexe">GitHub</a><br>
+<a href="https://linkedin.com/in/ashutosh-pradhan-1544772b3">LinkedIn</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Ashutosh Pradhan | Portfolio</p>
+</footer>
+
+</body>
+</html>
